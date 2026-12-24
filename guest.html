@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гость — Учёт электрооборудования</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-screen">
+  <header class="header">
+    <div>
+      <h1>Учёт электрооборудования и ТО</h1>
+      <p class="subtitle">Филиал «Южные электрические сети»</p>
+    </div>
+    <div class="header-right">
+      <span class="user-label">Гость</span>
+      <button class="btn btn-ghost" onclick="location.href='index.html'">Выйти</button>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="about">О компании</button>
+    <button class="tab" data-tab="photos">Фотогалерея</button>
+    <button class="tab" data-tab="help-guest">Помощь и контакты</button>
+  </nav>
+
+  <!-- О компании -->
+  <section id="tab-about" class="tab-content">
+    <div class="table-wrap" style="padding:40px; line-height:1.8; color:#fff;">
+      <h2 style="color:#e9d5ff; margin-bottom:20px;">О компании</h2>
+      <p>Филиал «Южные электрические сети» является региональным подразделением крупной энергетической компании Юга России. Основной деятельностью организации является передача и распределение электрической энергии потребителям, а также технологическое присоединение к электрическим сетям новых объектов промышленного и бытового назначения.</p>
+
+      <h3 style="color:#e9d5ff; margin:25px 0 15px;">Руководство</h3>
+      <ul>
+        <li><b>Директор филиала:</b> Волков Дмитрий Андреевич</li>
+        <li><b>Главный инженер:</b> Соколов Артем Викторович</li>
+        <li><b>Заместитель директора по развитию:</b> Морозова Анна Сергеевна</li>
+      </ul>
+
+      <h3 style="color:#e9d5ff; margin:25px 0 15px;">Подразделения и сотрудники</h3>
+      <ul>
+        <li><b>Центральный РЭС:</b> Павлов Егор Олегович (начальник), Крылов Максим Игоревич (инженер)</li>
+        <li><b>Северный РЭС:</b> Лебедев Игорь Владимирович (начальник), Зайцев Никита Денисович (электромонтер)</li>
+        <li><b>Южный РЭС:</b> Орлов Александр Петрович (начальник), Романов Виктор Алексеевич (мастер участка)</li>
+      </ul>
+
+      <p>Общая численность персонала филиала составляет более 200 человек. В зоне ответственности организации находятся трансформаторные подстанции, распределительные пункты и линии электропередачи различных классов напряжения.</p>
+    </div>
+  </section>
+
+  <!-- Фотогалерея -->
+  <section id="tab-photos" class="tab-content hidden">
+    <div class="table-wrap" style="padding:40px; color:#fff;">
+      <h2 style="color:#e9d5ff; margin-bottom:20px;">Фотогалерея филиала</h2>
+      <p style="margin-bottom:20px;">В данном разделе представлены фотографии, иллюстрирующие деятельность компании: работа на подстанциях, обслуживание линий электропередачи и современное оборудование.</p>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+        <div style="text-align:center;">
+          <img src="photo1.jpg" alt="Подстанция" style="width:100%; height:200px; object-fit:cover; border-radius:10px; margin-bottom:10px;">
+          <p><b>Работа на трансформаторной подстанции</b></p>
+        </div>
+        <div style="text-align:center;">
+          <img src="photo2.jpg" alt="ЛЭП" style="width:100%; height:200px; object-fit:cover; border-radius:10px; margin-bottom:10px;">
+          <p><b>Обслуживание высоковольтных линий электропередачи</b></p>
+        </div>
+        <div style="text-align:center;">
+          <img src="photo3.jpg" alt="Сотрудники" style="width:100%; height:200px; object-fit:cover; border-radius:10px; margin-bottom:10px;">
+          <p><b>Сотрудники ремонтной бригады</b></p>
+        </div>
+        <div style="text-align:center;">
+          <img src="photo4.jpg" alt="Диспетчерская" style="width:100%; height:200px; object-fit:cover; border-radius:10px; margin-bottom:10px;">
+          <p><b>Диспетчерская служба предприятия</b></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Помощь и контакты -->
+  <section id="tab-help-guest" class="tab-content hidden">
+    <div class="table-wrap" style="padding:40px; line-height:1.8; color:#fff;">
+      <h2 style="color:#e9d5ff; margin-bottom:20px;">Помощь и контакты</h2>
+      <p>Для того чтобы получить доступ к системе учёта оборудования и просмотра внутренних данных, вам необходимо авторизоваться под своей учетной записью. В случае возникновения проблем обратитесь к администратору системы.</p>
+
+      <h3 style="color:#e9d5ff; margin:25px 0 15px;">Связаться с нами:</h3>
+      <ul>
+        <li><b>Адрес:</b> г. Краснодар, ул. Энергетиков, д. 15</li>
+        <li><b>Телефон:</b> 8 (800) 555-35-35</li>
+        <li><b>Электронная почта:</b> info@yug-energo.ru</li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<script src="guest.js"></script>
+</body>
+</html>
